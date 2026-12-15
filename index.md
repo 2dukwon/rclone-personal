@@ -1,17 +1,28 @@
-# Personal Rclone Google Drive Integration
+# Dukwon Personal Drive Integration
 
-This application is a personal OAuth integration for accessing my own Google Drive account using rclone on my personal computers.
+Dukwon Personal Drive Integration is a personal OAuth application for accessing and managing the application owner's Google Drive files using the open-source rclone software.
 
-The application is intended exclusively for personal file management, synchronization, backup, and local filesystem access.
+## Application Purpose
 
-It is not a commercial service and is not intended for public use.
+This application is intended exclusively for personal use on the owner's computers.
+
+It provides the following functionality:
+
+- Personal cloud file management
+- Local filesystem mounting
+- File synchronization and backup
+- Access to personal documents and research files
+
+Google Drive access is required solely to provide these file management functions.
+
+This application is not a commercial service and is not intended for public use. It is not affiliated with or endorsed by Google or the rclone project.
 
 ## Privacy Policy
 
 [View Privacy Policy](privacy.html)
 
-## Software
+## Underlying Software
 
-This integration uses the open-source rclone software.
+This application uses the open-source rclone software.
 
 https://rclone.org/
